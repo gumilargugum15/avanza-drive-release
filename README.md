@@ -6,6 +6,8 @@ Avanza Drive **bukan** Android Auto dan tidak membaca data mesin/ECU. Aplikasi b
 
 | Versi | Unduh | Catatan |
 | --- | --- | --- |
+| 1.4.0 Lite | [avanza-drive-lite.apk](v1.4.0/avanza-drive-lite.apk) — **unduh & instal langsung dari HP** | [catatan-rilis-lite](v1.4.0/catatan-rilis-lite.md) |
+| 1.4.0 (lengkap) | [avanza-drive.apk](v1.4.0/avanza-drive.apk) — **pasang lewat kabel USB** | [catatan-rilis](v1.4.0/catatan-rilis.md) |
 | 1.3.0 Lite | [avanza-drive-lite.apk](v1.3.0/avanza-drive-lite.apk) — **unduh & instal langsung dari HP** | [catatan-rilis-lite](v1.3.0/catatan-rilis-lite.md) |
 | 1.3.0 (lengkap) | [avanza-drive.apk](v1.3.0/avanza-drive.apk) — **pasang lewat kabel USB** | [catatan-rilis](v1.3.0/catatan-rilis.md) |
 | 1.2.0 Lite | [avanza-drive-lite.apk](v1.2.0/avanza-drive-lite.apk) — **unduh & instal langsung dari HP** | [catatan-rilis-lite](v1.2.0/catatan-rilis-lite.md) |
